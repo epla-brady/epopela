@@ -1,6 +1,6 @@
 # Elizabeth Pope
 
-The website of Elizabeth Pope, Landscape Architect: a full-screen homepage slideshow of four project photos, plus Portfolio, Studio, Recognition, Contact and Privacy pages. Plain HTML, CSS and JavaScript, with no build step.
+The website of Elizabeth Pope, Landscape Architect: a full-screen homepage slideshow of four project photos, plus Portfolio, About, Recognition, Contact and Privacy pages. Plain HTML, CSS and JavaScript, with no build step.
 
 Run it locally with `python3 -m http.server 8000`, then open http://localhost:8000.
 
@@ -22,6 +22,8 @@ Headings use Elgoc Light by Unidaas and body text uses HV Constantine by Harmona
 
 The four homepage slides (`01` to `04`) are project photos supplied by Elizabeth Pope, Landscape Architect.
 
+The two photos on the About page (`images/about/`) are supplied by Elizabeth Pope, Landscape Architect.
+
 The garden photos on the other pages are stock photos from Unsplash, used under the [Unsplash License](https://unsplash.com/license).
 
 | Photo | Photographer | Source |
@@ -32,5 +34,4 @@ The garden photos on the other pages are stock photos from Unsplash, used under 
 | garden/arbor | @tcooper86 | https://unsplash.com/photos/XfqGuWevmvs |
 | garden/clipped-hedges | @wel_shy | https://unsplash.com/photos/Cx3aQT2LMhI |
 | garden/stepping-path | @declansun | https://unsplash.com/photos/gmyQShe40CA |
-| garden/woodland-path | @kkhrysty | https://unsplash.com/photos/0Cq6MaJ3bQw |
 | garden/long-path | @haydoncl | https://unsplash.com/photos/564_sJMgSt0 |
