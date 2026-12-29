@@ -116,7 +116,8 @@ main :focus-visible { outline-color: var(--ink); }
 .split > img { object-fit: cover; aspect-ratio: 4 / 5; }
 
 .about { display: grid; gap: clamp(48px, 7vw, 120px); }
-.about .split img { object-fit: cover; aspect-ratio: 4 / 5; }
+.about .intro { gap: 28px; margin-bottom: 0; }
+.about .split img { object-fit: cover; aspect-ratio: 4 / 5; object-position: 50% 60%; }
 .about figcaption { display: grid; gap: 8px; margin-top: 22px; }
 .about figcaption h2 { text-transform: uppercase; letter-spacing: .04em; }
 .lines li, .facts div { border-top: 1px solid rgb(42 33 25 / .25); padding: 12px 0; }
