@@ -51,13 +51,13 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 .brand img { display: block; width: 100%; height: auto; filter: drop-shadow(0 0 3px rgb(30 24 18 / .6)) drop-shadow(0 0 16px rgb(30 24 18 / .7)); }
 
 .nav {
-  display: grid; grid-template-columns: 1fr 1fr; padding: 66px var(--edge) 0;
+  display: grid; grid-template-columns: 1fr 1fr; padding: 64px var(--edge) 0;
   column-gap: calc(var(--logo) + 2 * clamp(36px, 4vw, 72px)); /* leaves room for the logo between the two halves */
 }
 .nav ul:first-child { justify-self: end; }
 .nav ul { display: flex; gap: clamp(22px, 3.2vw, 64px); }
 .nav a, .footer { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
-.nav a { font-family: var(--heading); font-weight: 300; }
+.nav a { font-family: var(--heading); font-size: 16px; font-weight: 300; }
 .nav a, .footer a { transition: opacity .25s; }
 .nav a:hover, .footer a:hover { opacity: .65; }
 .nav [aria-current] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
