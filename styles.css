@@ -132,7 +132,8 @@ main :focus-visible { outline-color: var(--ink); }
 /* Shading that keeps the white type readable over the photo */
 .contact::before { content: ""; position: absolute; inset: auto 0 0; height: 420px; max-height: 100%; z-index: 1; background: linear-gradient(to top, rgb(30 24 18 / .82), rgb(30 24 18 / .68) 50%, transparent); }
 .contact-text { position: relative; z-index: 2; display: grid; justify-items: center; gap: 12px; }
-.contact address { display: grid; gap: 6px; font-style: normal; }
+.contact address { display: grid; gap: 6px; font-size: 16px; font-style: normal; } /* same size as the header links */
+@media (max-width: 1180px) { .contact address { font-size: 17px; } }
 .instagram { display: grid; place-content: center; width: 44px; height: 44px; transition: opacity .25s; }
 .instagram:hover { opacity: .65; }
 .instagram svg { display: block; }
