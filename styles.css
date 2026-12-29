@@ -9,7 +9,8 @@
 :root {
   --ink: #2a2119;
   --stone: #eae4dc;
-  --logo: clamp(390px, 32vw, 640px);
+  --logo: clamp(292.5px, 24vw, 480px);
+  --logo-top: calc(34px + var(--logo) * .029); /* keeps the logo level with the menu links */
   --edge: clamp(20px, 3.8vw, 76px);
   --heading: "Elgoc", Georgia, serif;
   --body: "HV Constantine", Georgia, serif;
@@ -43,7 +44,7 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 
 .header { position: relative; z-index: 2; }
 .brand {
-  position: absolute; top: 34px; left: 50%; transform: translateX(-50%);
+  position: absolute; top: var(--logo-top); left: 50%; transform: translateX(-50%);
   width: var(--logo); line-height: 0;
 }
 .brand a { display: block; }
@@ -64,8 +65,8 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 .footer button { letter-spacing: inherit; text-transform: inherit; }
 
 @media (max-width: 1180px) {
-  :root { --logo: min(400px, calc(100vw - 2 * var(--edge) - 52px)); }
-  .brand { top: 36px; left: var(--edge); transform: none; z-index: 2; }
+  :root { --logo: calc(.75 * min(400px, 100vw - 2 * var(--edge) - 52px)); --logo-top: 36px; }
+  .brand { left: var(--edge); transform: none; z-index: 2; }
   .menu-button {
     display: grid; gap: 8px; place-content: center; width: 44px; height: 44px;
     position: absolute; top: 28px; right: calc(var(--edge) - 8px); z-index: 2;
@@ -85,7 +86,7 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 }
 
 /* Inner pages */
-.page .header { height: calc(var(--logo) * .1744 + 72px); }
+.page .header { height: calc(var(--logo) * .1744 + 2 * var(--logo-top)); }
 .page .brand img { filter: none; }
 .page .footer { position: static; padding: 26px var(--edge); }
 main {
