@@ -9,6 +9,7 @@
 :root {
   --ink: #2a2119;
   --stone: #eae4dc;
+  --gardenia: #fcf8f5;
   --logo: clamp(292.5px, 24vw, 480px);
   --logo-top: calc(34px + var(--logo) * .029); /* keeps the logo level with the menu links */
   --edge: clamp(20px, 3.8vw, 76px);
@@ -72,7 +73,7 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
     display: grid; gap: 8px; place-content: center; width: 44px; height: 44px;
     position: absolute; top: 28px; right: calc(var(--edge) - 8px); z-index: 2;
   }
-  .menu-button span { width: 28px; height: 1px; background: #fff; transition: transform .3s; }
+  .menu-button span { width: 28px; height: 1px; background: currentColor; transition: transform .3s; }
   .menu-button[aria-expanded="true"] span:first-child { transform: translateY(4.5px) rotate(45deg); }
   .menu-button[aria-expanded="true"] span:last-child { transform: translateY(-4.5px) rotate(-45deg); }
   .nav {
@@ -81,14 +82,15 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
     visibility: hidden; opacity: 0; transition: opacity .3s, visibility .3s;
   }
   .nav.is-open { visibility: visible; opacity: 1; }
-  .page .nav { background: var(--ink); }
+  .page .nav { background: var(--gardenia); }
   .nav ul { flex-direction: column; gap: 30px; }
   .nav a { font-size: 17px; }
 }
 
 /* Inner pages */
-.page .header { height: calc(var(--logo) * .1744 + 2 * var(--logo-top)); }
-.page .brand img { filter: none; }
+.page .header { height: calc(var(--logo) * .1744 + 2 * var(--logo-top)); background: var(--gardenia); color: var(--ink); }
+.page .header :focus-visible { outline-color: var(--ink); }
+.page .brand img { content: url("images/logo-moss.svg"); filter: none; } /* the pale logo is for the homepage photos */
 main {
   background: var(--stone); color: var(--ink); font-family: var(--body); font-size: 20px; line-height: 1.55;
   padding: clamp(48px, 7vw, 120px) var(--edge); min-height: 65vh;
