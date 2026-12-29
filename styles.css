@@ -133,7 +133,7 @@ main :focus-visible { outline-color: var(--ink); }
 @media (max-width: 760px) {
   .projects, .split, .record { grid-template-columns: minmax(0, 1fr); }
   .projects li:nth-child(n) { grid-column: auto; }
-  .facts div { grid-template-columns: 8.5em 1fr; }
+  .facts div { grid-template-columns: 5.5em minmax(0, 1fr); overflow-wrap: anywhere; }
   .record li { grid-template-columns: 3.5em 1fr; gap: 2px 12px; }
   .record li span:last-child { grid-column: 2; }
 }
