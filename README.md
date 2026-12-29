@@ -1,6 +1,6 @@
 # Elizabeth Pope
 
-The website of Elizabeth Pope, Landscape Architect: a full-screen homepage slideshow of four project photos, plus Portfolio, Studio, Collage, Book, Recognition, Contact and Privacy pages. Plain HTML, CSS and JavaScript, with no build step.
+The website of Elizabeth Pope, Landscape Architect: a full-screen homepage slideshow of four project photos, plus Portfolio, Studio, Recognition, Contact and Privacy pages. Plain HTML, CSS and JavaScript, with no build step.
 
 Run it locally with `python3 -m http.server 8000`, then open http://localhost:8000.
 
@@ -32,13 +32,4 @@ The garden photos on the other pages are stock photos from Unsplash, used under 
 | garden/clipped-hedges | @wel_shy | https://unsplash.com/photos/Cx3aQT2LMhI |
 | garden/stepping-path | @declansun | https://unsplash.com/photos/gmyQShe40CA |
 | garden/woodland-path | @kkhrysty | https://unsplash.com/photos/0Cq6MaJ3bQw |
-| garden/canal | @girlwithredhat | https://unsplash.com/photos/oXfqLmJMQcQ |
-| garden/fountain | @karaeads | https://unsplash.com/photos/GevLspKMK7A |
-| garden/tree-walk | @marietevosyan | https://unsplash.com/photos/qgydivEWgsg |
-| garden/specimen-tree | @kkhrysty | https://unsplash.com/photos/2eCxmk4GFj0 |
-| garden/borders | @kristina001 | https://unsplash.com/photos/NlkE_uWSLLQ |
-| garden/frost | @anniespratt | https://unsplash.com/photos/MsIU8vZ5jMw |
-| garden/stone | @alef_visuals | https://unsplash.com/photos/t6COYpf_qzU |
-| garden/brick-path | @annietraygavin | https://unsplash.com/photos/aqqx2yrVB2M |
-| garden/hedge-arch | @tommaomaoer | https://unsplash.com/photos/zBinuBCM-oQ |
 | garden/long-path | @haydoncl | https://unsplash.com/photos/564_sJMgSt0 |
