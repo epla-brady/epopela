@@ -1,0 +1,10 @@
+/* Homepage opening: the brand mark on Gardenia, then a fade into the page.
+   opening.js decides when it plays and holds the timings. */
+.opening { display: none; }
+.is-opening .opening {
+  position: fixed; inset: 0; z-index: 10; display: grid; place-items: center;
+  background: var(--gardenia);
+}
+.opening img { display: block; width: auto; height: clamp(96px, 13vh, 132px); }
+.is-opening .opening.is-fading { pointer-events: none; animation: opening-fade ease-in-out forwards; }
+@keyframes opening-fade { to { opacity: 0; } }
