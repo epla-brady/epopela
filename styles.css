@@ -57,16 +57,12 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 .nav ul:first-child { justify-self: end; }
 .nav ul { display: flex; gap: clamp(22px, 3.2vw, 64px); }
 .nav a, .footer { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
-.nav a, .footer a, .footer button { transition: opacity .25s; }
-.nav a:hover, .footer a:hover, .footer button:hover { opacity: .65; }
+.nav a, .footer a { transition: opacity .25s; }
+.nav a:hover, .footer a:hover { opacity: .65; }
 .nav [aria-current] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
 .menu-button { display: none; }
 
-.footer {
-  position: fixed; z-index: 2; inset: auto 0 0; padding: 0 26px 26px;
-  display: flex; justify-content: space-between; font-size: 12px;
-}
-.footer button { letter-spacing: inherit; text-transform: inherit; }
+.footer { display: flex; justify-content: flex-end; padding: 26px var(--edge); font-size: 12px; }
 
 @media (max-width: 1180px) {
   :root { --logo: calc(.75 * min(400px, 100vw - 2 * var(--edge) - 52px)); --logo-top: 36px; }
@@ -92,7 +88,6 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 /* Inner pages */
 .page .header { height: calc(var(--logo) * .1744 + 2 * var(--logo-top)); }
 .page .brand img { filter: none; }
-.page .footer { position: static; padding: 26px var(--edge); }
 main {
   background: var(--stone); color: var(--ink); font-family: var(--body); font-size: 20px; line-height: 1.55;
   padding: clamp(48px, 7vw, 120px) var(--edge); min-height: 65vh;

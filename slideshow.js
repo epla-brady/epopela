@@ -2,11 +2,11 @@ const SLIDE_COUNT = 4;      // images/01 to images/04
 const SECONDS_PER_SLIDE = 6;
 
 const stage = document.getElementById("slides");
-const pauseButton = document.getElementById("pause");
 const slides = [stage.querySelector(".slide")];
 let current = 0;
 let timer;
-let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Visitors whose device asks for reduced motion see the first photo only.
+const paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Each photo is loaded one slide ahead, so the page opens with a single image.
 function load(index) {
@@ -44,18 +44,7 @@ function schedule() {
   timer = setTimeout(advance, SECONDS_PER_SLIDE * 1000);
 }
 
-function updateButton() {
-  pauseButton.textContent = paused ? "Play" : "Pause";
-  pauseButton.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
-}
-
-pauseButton.addEventListener("click", () => {
-  paused = !paused;
-  updateButton();
-  schedule();
-});
 document.addEventListener("visibilitychange", schedule);
 
-updateButton();
 if (document.readyState === "complete") schedule();
 else addEventListener("load", schedule);
