@@ -44,7 +44,12 @@ function schedule() {
   timer = setTimeout(advance, SECONDS_PER_SLIDE * 1000);
 }
 
-document.addEventListener("visibilitychange", schedule);
-
-if (document.readyState === "complete") schedule();
-else addEventListener("load", schedule);
+// The first photo's time starts once the page has loaded and the opening has finished.
+const loaded = new Promise((resolve) => {
+  if (document.readyState === "complete") resolve();
+  else addEventListener("load", resolve, { once: true });
+});
+Promise.all([loaded, window.openingDone]).then(() => {
+  document.addEventListener("visibilitychange", schedule);
+  schedule();
+});
