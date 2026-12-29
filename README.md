@@ -24,6 +24,8 @@ The four homepage slides (`01` to `04`) are project photos supplied by Elizabeth
 
 The two photos on the About page (`images/about/`) are supplied by Elizabeth Pope, Landscape Architect.
 
+The photo on the Contact page (`images/contact/`) is supplied by Elizabeth Pope, Landscape Architect.
+
 The garden photos on the other pages are stock photos from Unsplash, used under the [Unsplash License](https://unsplash.com/license).
 
 | Photo | Photographer | Source |
@@ -34,4 +36,3 @@ The garden photos on the other pages are stock photos from Unsplash, used under 
 | garden/arbor | @tcooper86 | https://unsplash.com/photos/XfqGuWevmvs |
 | garden/clipped-hedges | @wel_shy | https://unsplash.com/photos/Cx3aQT2LMhI |
 | garden/stepping-path | @declansun | https://unsplash.com/photos/gmyQShe40CA |
-| garden/long-path | @haydoncl | https://unsplash.com/photos/564_sJMgSt0 |
