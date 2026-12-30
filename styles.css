@@ -149,9 +149,9 @@ main :focus-visible { outline-color: var(--ink); }
 }
 .contact-form button:hover, .contact-form button:disabled { opacity: .65; }
 .form-status { justify-self: center; max-width: none; text-align: center; }
-.form-status:empty { margin-top: -22px; }
+.form-status:empty { position: absolute; }
 .trap { display: none; }
-@media (max-width: 760px) { .contact-form { grid-template-columns: minmax(0, 1fr); gap: 16px; } .form-status:empty { margin-top: -16px; } }
+@media (max-width: 760px) { .contact-form { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
 .instagram { display: grid; place-content: center; width: 44px; height: 44px; transition: opacity .25s; }
 .instagram:hover { opacity: .65; }
 .instagram svg { display: block; }
