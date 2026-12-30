@@ -1,4 +1,10 @@
 /* The Portfolio page and the gallery page for each project */
+/* Three projects in a row on wide screens */
+@media (min-width: 1000px) {
+  .press-wide { --gap: clamp(32px, 4vw, 60px); gap: var(--gap); }
+  .press-wide li { width: min(488px, (100% - 2 * var(--gap)) / 3 - .1px); }
+}
+
 /* Each project's name in capitals, with its location below */
 .press-wide .press-name { letter-spacing: .2em; text-indent: .2em; text-transform: uppercase; }
 .press-place { display: block; margin-top: 4px; font-family: var(--body); font-size: 17px; letter-spacing: 0; text-indent: 0; text-transform: none; }
