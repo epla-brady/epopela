@@ -1,0 +1,14 @@
+/* The Portfolio page and the gallery page for each project */
+.gallery { padding: 0 var(--edge) clamp(20px, 3.8vw, 76px); }
+.gallery-bar { position: sticky; top: 0; z-index: 1; height: 104px; margin-inline: calc(-1 * var(--edge)); background: var(--gardenia); } /* keeps the back button in reach */
+.photos { display: grid; gap: clamp(16px, 2.4vw, 44px); width: min(100%, (100vh - 134px) * 1.5); margin-inline: auto; } /* a whole photo fits on the screen below the bar */
+.photos img { aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 760px) { .photos { width: 100%; } }
+
+/* Clicking a project slides its picture to its place in the gallery. The picture has the same view-transition-name on both pages.
+   Browsers without this feature just open the page. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .8s; }
+  ::view-transition-group(*) { animation-timing-function: cubic-bezier(.4, 0, .2, 1); }
+}

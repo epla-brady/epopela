@@ -95,7 +95,7 @@ main {
   background: var(--stone); color: var(--ink); font-family: var(--body); font-size: 20px; line-height: 1.55;
   padding: clamp(48px, 7vw, 120px) var(--edge); min-height: 65vh;
 }
-main:is(.recognition, .about, .profile) { background: var(--gardenia); } /* matches the header */
+main:is(.portfolio, .gallery, .recognition, .about, .profile) { background: var(--gardenia); } /* matches the header */
 main img { display: block; width: 100%; height: auto; }
 main h1 { font-size: clamp(46px, 7vw, 112px); line-height: 1; }
 main h2 { font-size: clamp(26px, 2.3vw, 36px); }
@@ -103,17 +103,8 @@ main p { max-width: 34em; }
 main a { text-decoration: underline; text-underline-offset: 3px; }
 main :focus-visible { outline-color: var(--ink); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.sample { font-size: 17px; color: #6b5d4f; }
 .lead { font-family: var(--heading); font-size: clamp(24px, 2.3vw, 36px); line-height: 1.25; }
 .intro { display: grid; gap: 14px; margin-bottom: clamp(36px, 5vw, 80px); }
-
-.projects { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(44px, 6vw, 96px) clamp(16px, 2.4vw, 44px); align-items: end; }
-.projects li { grid-column: span 6; }
-.projects li:nth-child(1), .projects li:nth-child(4) { grid-column: span 7; }
-.projects li:nth-child(2), .projects li:nth-child(3) { grid-column: span 5; }
-.projects h2 { margin-top: 18px; }
-.projects img { object-fit: cover; aspect-ratio: 3 / 2; }
-.projects li:nth-child(2) img, .projects li:nth-child(3) img { aspect-ratio: 4 / 5; }
 
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 7vw, 130px); align-items: start; }
 .split > div { display: grid; gap: 22px; }
@@ -158,11 +149,13 @@ main :focus-visible { outline-color: var(--ink); }
 
 .lines li { border-top: 1px solid rgb(42 33 25 / .25); padding: 12px 0; }
 
-/* Recognition: hovering over a picture fades it and shows the article's name */
+/* Recognition and Portfolio: hovering over a picture fades it and shows its name */
 .press { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(32px, 4vw, 60px); }
 .press li { width: 260px; }
 .press a { display: grid; gap: 14px; text-align: center; text-decoration: none; }
 .press img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity .35s; }
+.press-wide li { width: 488px; } /* Portfolio: horizontal pictures, as tall as the ones on Recognition */
+.press-wide img { aspect-ratio: 3 / 2; }
 .press-name { text-wrap: balance; font-family: var(--heading); font-size: 20px; line-height: 1.3; color: #302820; }
 @media (hover: hover) { /* touch screens can't hover, so there the name stays below the picture */
   .press a > * { grid-area: 1 / 1; }
@@ -170,12 +163,20 @@ main :focus-visible { outline-color: var(--ink); }
   .press a:is(:hover, :focus-visible) > :first-child { opacity: .3; }
   .press a:is(:hover, :focus-visible) .press-name { opacity: 1; }
 }
+
+/* The back button on the pages without a header: each person and each project */
+.back {
+  position: absolute; top: 30px; left: var(--edge); display: flex; align-items: center; gap: 14px; min-height: 44px;
+  font-family: var(--heading); font-size: 16px; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; /* matches the header links */
+  transition: opacity .25s;
+}
+.back:hover { opacity: .65; }
+
 .text { display: grid; gap: 20px; }
 .text h2 { margin-top: 20px; }
 
 @media (max-width: 760px) {
-  .projects, .split { grid-template-columns: minmax(0, 1fr); }
-  .projects li:nth-child(n) { grid-column: auto; }
+  .split { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

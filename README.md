@@ -12,9 +12,10 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 - **Opening:** the brand mark is `images/mark-moss.svg`. Its hold and fade times are at the top of `opening.js` and its size is in `opening.css`; after changing either, raise its `?v=` number in `index.html`.
 - **Styles and script:** after changing `styles.css`, `menu.js` or `slideshow.js`, raise the `?v=` number in every `.html` file so returning visitors get the new version.
 - **About:** `about.html` shows the two portraits, which open `elizabeth.html` and `brady.html`. Their layout and the sliding transition are in `about.css`; after changing it, raise its `?v=` number in those three files.
+- **Portfolio:** each project is one `<li>` in `portfolio.html`, with a horizontal (3:2) picture and the name shown on hover, and a gallery page such as `tidal-oaks.html`. To add a project, put 2400px and 1200px wide photos in a new folder in `images/projects/`, copy both of those, and give the project's picture the same new `view-transition-name` on both pages. Shared layout is in `gallery.css`; after changing it, raise its `?v=` number in those files.
 - **Recognition:** each article is one `<li>` in `recognition.html`: a portrait (4:5) picture from `images/press/`, its link, and the name shown on hover. On touch screens the name sits below the picture.
-- **Menu:** the header is repeated in every `.html` file except `elizabeth.html` and `brady.html`, which have a back button instead, so change it in each one. No page has a footer.
-- **Sample content:** search the `.html` files for `sample` and `To come` to find text that still needs replacing.
+- **Menu:** the header is repeated in every `.html` file except `elizabeth.html`, `brady.html` and the project galleries, which have a back button instead, so change it in each one. No page has a footer.
+- **Sample content:** search the `.html` files for `To come` to find text that still needs replacing.
 
 ## Fonts
 
@@ -34,13 +35,4 @@ The photo on the Contact page (`images/contact/`) is supplied by Elizabeth Pope,
 
 The House Beautiful picture on the Recognition page (`images/press/house-beautiful.jpg`) is supplied by Elizabeth Pope, Landscape Architect. The Color By K picture (`images/press/color-by-k.jpg`) is by Marni Rothschild Durlach, © Marni Rothschild Pictures, used with permission.
 
-The garden photos on the other pages are stock photos from Unsplash, used under the [Unsplash License](https://unsplash.com/license).
-
-| Photo | Photographer | Source |
-| --- | --- | --- |
-| garden/entry-court | @supergios | https://unsplash.com/photos/h9KXTfIvjVU |
-| garden/hedge-walk | @mx | https://unsplash.com/photos/bQYV0dz9GjE |
-| garden/walled-garden | @anniespratt | https://unsplash.com/photos/4U9azPdkLOA |
-| garden/arbor | @tcooper86 | https://unsplash.com/photos/XfqGuWevmvs |
-| garden/clipped-hedges | @wel_shy | https://unsplash.com/photos/Cx3aQT2LMhI |
-| garden/stepping-path | @declansun | https://unsplash.com/photos/gmyQShe40CA |
+The project photos on the Portfolio page (`images/projects/`) are supplied by Elizabeth Pope, Landscape Architect.
