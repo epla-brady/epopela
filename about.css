@@ -12,6 +12,7 @@
 /* These pages have no header, only the back button */
 .profile { position: relative; display: grid; gap: 36px; align-items: start; padding-top: 104px; }
 .profile > div { display: grid; gap: 16px; font-size: 17px; }
+.profile p { text-wrap: pretty; } /* avoids a single word on the last line */
 .profile h1 { font-size: clamp(26px, 2.3vw, 36px); line-height: 1.1; letter-spacing: .04em; text-transform: uppercase; margin-bottom: -10px; }
 .back { position: absolute; top: 30px; left: var(--edge); display: flex; align-items: center; gap: 14px; min-height: 44px; transition: opacity .25s; }
 .back:hover { opacity: .65; }
