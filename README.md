@@ -18,6 +18,10 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 
 Headings use Elgoc Light by Unidaas and body text uses HV Constantine by Harmonais Visual. Both are commercial fonts used under web licenses and are not free to reuse. The header links also use Elgoc Light, and the footer uses Jost from Google Fonts.
 
+## Contact form
+
+GitHub Pages can't process forms, so the form on the Contact page posts to [Web3Forms](https://web3forms.com), which emails each message to the studio. The `access_key` in `contact.html` decides which inbox receives them. The key is meant to be public.
+
 ## Photo credits
 
 The four homepage slides (`01` to `04`) are project photos supplied by Elizabeth Pope, Landscape Architect.
