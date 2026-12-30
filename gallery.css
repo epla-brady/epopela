@@ -6,10 +6,13 @@
 
 .gallery { padding: 0 var(--edge) clamp(20px, 3.8vw, 76px); }
 .gallery-bar { position: sticky; top: 0; z-index: 1; height: 104px; margin-inline: calc(-1 * var(--edge)); background: var(--gardenia); } /* keeps the back button in reach */
-.photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 44px); width: min(100%, (100vh - 134px) * 1.5); margin-inline: auto; } /* a whole photo fits on the screen below the bar */
+.photos { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 44px); width: min(100%, (100vh - 134px) * 1.5); margin-inline: auto; } /* a whole photo fits on the screen below the bar */
 .photos img { grid-column: 1 / -1; aspect-ratio: 3 / 2; object-fit: cover; }
 .photos .tall { aspect-ratio: 3 / 4; } /* two vertical photos share a row, as tall as a horizontal one */
-@media (min-width: 761px) { .photos .tall { grid-column: auto; } }
+@media (min-width: 761px) {
+  .photos .tall { grid-column: span 3; }
+  .photos .three { grid-column: span 2; aspect-ratio: 2 / 3; } /* or three share a row */
+}
 @media (max-width: 760px) { .photos { width: 100%; } }
 
 /* Clicking a project slides its picture to its place in the gallery. The picture has the same view-transition-name on both pages.
