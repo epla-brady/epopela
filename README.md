@@ -13,12 +13,12 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 - **Styles and script:** after changing `styles.css`, `menu.js` or `slideshow.js`, raise the `?v=` number in every `.html` file so returning visitors get the new version.
 - **About:** `about.html` shows the two portraits, which open `elizabeth.html` and `brady.html`. Their layout and the sliding transition are in `about.css`; after changing it, raise its `?v=` number in those three files.
 - **Recognition:** each article is one `<li>` in `recognition.html`: a portrait (4:5) picture from `images/press/`, its link, and the name shown on hover. On touch screens the name sits below the picture.
-- **Menu:** the header is repeated in every `.html` file except `elizabeth.html` and `brady.html`, which have a back button instead, and the footer is in `portfolio.html`, `recognition.html` and `privacy.html`, so change them in each one.
+- **Menu:** the header is repeated in every `.html` file except `elizabeth.html` and `brady.html`, which have a back button instead, so change it in each one. No page has a footer.
 - **Sample content:** search the `.html` files for `sample` and `To come` to find text that still needs replacing.
 
 ## Fonts
 
-Headings use Elgoc Light by Unidaas and body text uses HV Constantine by Harmonais Visual. Both are commercial fonts used under web licenses and are not free to reuse. The header links also use Elgoc Light, and the footer uses Jost from Google Fonts.
+Headings use Elgoc Light by Unidaas and body text uses HV Constantine by Harmonais Visual. Both are commercial fonts used under web licenses and are not free to reuse. The header links also use Elgoc Light, and Jost from Google Fonts is the default for any other text.
 
 ## Contact form
 

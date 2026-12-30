@@ -57,14 +57,13 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 }
 .nav ul:first-child { justify-self: end; }
 .nav ul { display: flex; gap: clamp(22px, 3.2vw, 64px); }
-.nav a, .footer { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
-.nav a { font-family: var(--heading); font-size: 16px; font-weight: 300; }
-.nav a, .footer a { transition: opacity .25s; }
-.nav a:hover, .footer a:hover { opacity: .65; }
+.nav a {
+  font-family: var(--heading); font-size: 16px; font-weight: 300; letter-spacing: .2em; text-transform: uppercase;
+  transition: opacity .25s;
+}
+.nav a:hover { opacity: .65; }
 .nav [aria-current] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 8px; }
 .menu-button { display: none; }
-
-.footer { display: flex; justify-content: flex-end; padding: 26px var(--edge); font-size: 12px; }
 
 @media (max-width: 1180px) {
   :root { --logo: calc(.75 * min(400px, 100vw - 2 * var(--edge) - 52px)); --logo-top: 36px; }
@@ -88,6 +87,7 @@ button { background: none; border: 0; color: inherit; font: inherit; cursor: poi
 }
 
 /* Inner pages */
+.page { background: var(--gardenia); }
 .page .header { height: calc(var(--logo) * .1744 + 2 * var(--logo-top)); background: var(--gardenia); color: var(--ink); }
 .page .header :focus-visible { outline-color: var(--ink); }
 .page .brand img { content: url("images/logo-moss.svg"); filter: none; } /* the pale logo is for the homepage photos */
@@ -119,9 +119,12 @@ main :focus-visible { outline-color: var(--ink); }
 .split > div { display: grid; gap: 22px; }
 .split > img { object-fit: cover; aspect-ratio: 4 / 5; }
 
-/* Contact: the photo fills the screen below the header, with the form at the foot of it */
+/* Short pages still fill the screen */
 .page-full { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
 .page-full .header { flex: none; }
+.page-full main { flex: 1 0 auto; }
+
+/* Contact: the photo fills the screen below the header, with the form at the foot of it */
 .contact { position: relative; isolation: isolate; flex: 1; padding: 0; display: grid; align-items: end; min-height: 0; color: #fff; }
 .contact > img { position: absolute; inset: 0; height: 100%; object-fit: cover; }
 .contact-text {
@@ -156,7 +159,6 @@ main :focus-visible { outline-color: var(--ink); }
 .lines li { border-top: 1px solid rgb(42 33 25 / .25); padding: 12px 0; }
 
 /* Recognition: hovering over a picture fades it and shows the article's name */
-.recognition { flex: 1; }
 .press { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(32px, 4vw, 60px); }
 .press li { width: 260px; }
 .press a { display: grid; gap: 14px; text-align: center; text-decoration: none; }
