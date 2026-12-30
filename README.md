@@ -35,4 +35,6 @@ The photo on the Contact page (`images/contact/`) is supplied by Elizabeth Pope,
 
 The House Beautiful picture on the Recognition page (`images/press/house-beautiful.jpg`) is supplied by Elizabeth Pope, Landscape Architect. The Color By K picture (`images/press/color-by-k.jpg`) is by Marni Rothschild Durlach, © Marni Rothschild Pictures, used with permission.
 
+`images/press/potted-boxwood.png` is the logo of The Potted Boxwood, whose video it links to. It stands in until a clip from the video arrives.
+
 The project photos on the Portfolio page (`images/projects/`) are supplied by Elizabeth Pope, Landscape Architect.

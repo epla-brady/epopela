@@ -156,7 +156,6 @@ main :focus-visible { outline-color: var(--ink); }
 .press img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity .35s; }
 .press-wide li { width: 488px; } /* Portfolio: horizontal pictures, as tall as the ones on Recognition */
 .press-wide img { aspect-ratio: 3 / 2; }
-.placeholder { display: grid; place-content: end center; width: 100%; aspect-ratio: 4 / 5; padding-bottom: 20px; background: #c9c6aa; color: #302820; font-size: 15px; transition: opacity .35s; }
 .press-name { text-wrap: balance; font-family: var(--heading); font-size: 20px; line-height: 1.3; color: #302820; }
 @media (hover: hover) { /* touch screens can't hover, so there the name stays below the picture */
   .press a > * { grid-area: 1 / 1; }
