@@ -95,6 +95,7 @@ main {
   background: var(--stone); color: var(--ink); font-family: var(--body); font-size: 20px; line-height: 1.55;
   padding: clamp(48px, 7vw, 120px) var(--edge); min-height: 65vh;
 }
+main:is(.recognition, .about, .profile) { background: var(--gardenia); } /* matches the header */
 main img { display: block; width: 100%; height: auto; }
 main h1 { font-size: clamp(46px, 7vw, 112px); line-height: 1; }
 main h2 { font-size: clamp(26px, 2.3vw, 36px); }
