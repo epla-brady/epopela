@@ -152,6 +152,7 @@ main :focus-visible { outline-color: var(--ink); }
 /* Recognition and Portfolio: hovering over a picture fades it and shows its name */
 .press { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(32px, 4vw, 60px); }
 .press li { width: 260px; }
+.recognition .press { display: grid; grid-template-columns: repeat(auto-fit, 260px); } /* a short last row lines up from the left */
 .press a { display: grid; gap: 14px; text-align: center; text-decoration: none; }
 .press img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity .35s; }
 .press-wide li { width: 488px; } /* Portfolio: horizontal pictures, as tall as the ones on Recognition */
