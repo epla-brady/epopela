@@ -154,23 +154,26 @@ main :focus-visible { outline-color: var(--ink); }
 
 .lines li { border-top: 1px solid rgb(42 33 25 / .25); padding: 12px 0; }
 
-.record { display: grid; grid-template-columns: 1fr 3fr; gap: 20px; margin-bottom: clamp(36px, 4vw, 64px); }
-.record li { display: grid; grid-template-columns: 1fr 3fr 2fr; gap: 16px; padding: 14px 0; border-top: 1px solid rgb(42 33 25 / .25); color: #6b5d4f; }
-.record .press { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: clamp(16px, 2.4vw, 44px); }
-.record .press li { display: block; padding: 0; border: 0; }
-.record .press span:last-child { grid-column: 1; }
-.press a { display: grid; gap: 14px; text-decoration: none; transition: opacity .25s; }
-.press a:hover { opacity: .75; }
-.press img, .press .placeholder { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.press .placeholder { display: grid; place-content: center; background: #c9c6aa; color: #302820; }
+/* Recognition: hovering over a picture fades it and shows the article's name */
+.recognition { flex: 1; }
+.press { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(32px, 4vw, 60px); }
+.press li { width: 260px; }
+.press a { display: grid; gap: 14px; text-align: center; text-decoration: none; }
+.press img, .placeholder { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity .35s; }
+.placeholder { display: grid; place-content: end center; padding-bottom: 20px; background: #c9c6aa; color: #302820; font-size: 15px; }
+.press-name { text-wrap: balance; font-family: var(--heading); font-size: 20px; line-height: 1.3; color: #302820; }
+@media (hover: hover) { /* touch screens can't hover, so there the name stays below the picture */
+  .press a > * { grid-area: 1 / 1; }
+  .press-name { z-index: 1; align-self: center; padding: 20px; opacity: 0; transition: opacity .35s; }
+  .press a:is(:hover, :focus-visible) > :first-child { opacity: .3; }
+  .press a:is(:hover, :focus-visible) .press-name { opacity: 1; }
+}
 .text { display: grid; gap: 20px; }
 .text h2 { margin-top: 20px; }
 
 @media (max-width: 760px) {
-  .projects, .split, .record { grid-template-columns: minmax(0, 1fr); }
+  .projects, .split { grid-template-columns: minmax(0, 1fr); }
   .projects li:nth-child(n) { grid-column: auto; }
-  .record li { grid-template-columns: 3.5em 1fr; gap: 2px 12px; }
-  .record li span:last-child { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
