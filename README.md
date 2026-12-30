@@ -12,7 +12,7 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 - **Opening:** the brand mark is `images/mark-moss.svg`. Its hold and fade times are at the top of `opening.js` and its size is in `opening.css`; after changing either, raise its `?v=` number in `index.html`.
 - **Styles and script:** after changing `styles.css`, `menu.js` or `slideshow.js`, raise the `?v=` number in every `.html` file so returning visitors get the new version.
 - **About:** `about.html` shows the two portraits, which open `elizabeth.html` and `brady.html`. Their layout and the sliding transition are in `about.css`; after changing it, raise its `?v=` number in those three files.
-- **Menu:** the header is repeated in every `.html` file except `elizabeth.html` and `brady.html`, which have a back button instead, and the footer in every one except `index.html`, so change them in each one.
+- **Menu:** the header is repeated in every `.html` file except `elizabeth.html` and `brady.html`, which have a back button instead, and the footer is in `portfolio.html`, `recognition.html` and `privacy.html`, so change them in each one.
 - **Sample content:** search the `.html` files for `sample` and `To come` to find text that still needs replacing.
 
 ## Fonts

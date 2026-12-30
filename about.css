@@ -1,6 +1,6 @@
 /* The About page and the page for each person */
 .portrait { object-fit: cover; aspect-ratio: 4 / 5; object-position: 50% 60%; }
-.about { flex: 1; } /* keeps the footer at the foot of the screen */
+.about { flex: 1; } /* fills the screen */
 .about a { text-decoration: none; }
 
 .people { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
