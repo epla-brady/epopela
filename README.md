@@ -11,6 +11,7 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 - **Timing and number of slides:** set at the top of `slideshow.js`.
 - **Opening:** the brand mark is `images/mark-moss.svg`. Its hold and fade times are at the top of `opening.js` and its size is in `opening.css`; after changing either, raise its `?v=` number in `index.html`.
 - **Styles and script:** after changing `styles.css`, `menu.js` or `slideshow.js`, raise the `?v=` number in every `.html` file so returning visitors get the new version.
+- **About:** `about.html` shows the two portraits, which open `elizabeth.html` and `brady.html`. Their layout and the sliding transition are in `about.css`; after changing it, raise its `?v=` number in those three files.
 - **Menu:** the header is repeated in every `.html` file, and the footer in every one except `index.html`, so change them in each one.
 - **Sample content:** search the `.html` files for `sample` and `To come` to find text that still needs replacing.
 
@@ -26,7 +27,7 @@ GitHub Pages can't process forms, so the form on the Contact page posts to [Web3
 
 The four homepage slides (`01` to `04`) are project photos supplied by Elizabeth Pope, Landscape Architect.
 
-The two photos on the About page (`images/about/`) are supplied by Elizabeth Pope, Landscape Architect.
+The two portraits (`images/about/`) are supplied by Elizabeth Pope, Landscape Architect.
 
 The photo on the Contact page (`images/contact/`) is supplied by Elizabeth Pope, Landscape Architect.
 
