@@ -1,8 +1,8 @@
 /* The Portfolio page and the gallery page for each project */
-/* Three projects in a row on wide screens */
+/* Three projects in a row on wide screens; a short last row lines up from the left */
 @media (min-width: 1000px) {
-  .press-wide { --gap: clamp(32px, 4vw, 60px); gap: var(--gap); }
-  .press-wide li { width: min(488px, (100% - 2 * var(--gap)) / 3 - .1px); }
+  .press-wide { display: grid; grid-template-columns: repeat(3, minmax(0, 488px)); }
+  .press-wide li { width: auto; }
 }
 
 /* Each project's name in capitals, with its location below */
