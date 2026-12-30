@@ -3,22 +3,28 @@
 .about { flex: 1; } /* keeps the footer at the foot of the screen */
 .about a { text-decoration: none; }
 
-.people { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 4vw, 60px); max-width: 820px; margin: 0 auto; }
-.people a { display: grid; gap: 18px; transition: opacity .25s; }
+.people { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
+.people a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; transition: opacity .25s; }
 .people a:hover { opacity: .8; }
-.people h2 { font-size: clamp(13px, 1.25vw, 18px); line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; text-align: center; }
+.people h2, .back { font-family: var(--heading); font-size: 16px; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; } /* matches the header links */
+.people h2 { justify-self: center; text-align: center; }
 
-.profile { display: grid; gap: 36px; align-items: start; }
+/* These pages have no header, only the back button */
+.profile { position: relative; display: grid; gap: 36px; align-items: start; padding-top: 104px; }
 .profile > div { display: grid; gap: 22px; }
 .profile h1 { font-size: clamp(26px, 2.3vw, 36px); line-height: 1.1; letter-spacing: .04em; text-transform: uppercase; margin-bottom: -14px; }
-.back { justify-self: start; margin-top: 10px; font-family: var(--heading); font-size: 16px; letter-spacing: .2em; text-transform: uppercase; transition: opacity .25s; }
+.back { position: absolute; top: 30px; left: var(--edge); display: flex; align-items: center; gap: 14px; min-height: 44px; transition: opacity .25s; }
 .back:hover { opacity: .65; }
 @media (min-width: 761px) {
-  .profile { grid-template-columns: 2fr 3fr; gap: clamp(32px, 5vw, 72px); }
-  .profile-brady { grid-template-columns: 3fr 2fr; }
+  .people { gap: clamp(60px, 7vw, 100px); }
+  .people h2 { white-space: nowrap; }
+  .profile {
+    grid-template-columns: 300px 1fr; gap: clamp(32px, 5vw, 72px); padding-inline: max(var(--edge), (100% - 960px) / 2);
+    padding-top: calc(var(--logo) * .1744 + 2 * var(--logo-top) + clamp(48px, 7vw, 120px)); /* level with the photos on the About page */
+  }
+  .profile-brady { grid-template-columns: 1fr 300px; }
   .profile-brady .portrait { order: 1; } /* photo on the right, matching its place on the About page */
 }
-@media (min-width: 1181px) { .profile { padding-inline: max(14vw, (100% - 1120px) / 2); } }
 
 /* Clicking a photo slides it to its place on the person's page. Browsers without this feature just open the page. */
 @media (prefers-reduced-motion: no-preference) {
