@@ -1,4 +1,9 @@
 /* The Portfolio page and the gallery page for each project */
+/* Each project's name in capitals, with its location below */
+.press-wide .press-name { letter-spacing: .2em; text-indent: .2em; text-transform: uppercase; }
+.press-place { display: block; margin-top: 4px; font-family: var(--body); font-size: 17px; letter-spacing: 0; text-indent: 0; text-transform: none; }
+@media (hover: hover) { .press-wide a:is(:hover, :focus-visible) > :first-child { opacity: .15; } } /* fades further than on Recognition so both lines are easy to read */
+
 .gallery { padding: 0 var(--edge) clamp(20px, 3.8vw, 76px); }
 .gallery-bar { position: sticky; top: 0; z-index: 1; height: 104px; margin-inline: calc(-1 * var(--edge)); background: var(--gardenia); } /* keeps the back button in reach */
 .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 44px); width: min(100%, (100vh - 134px) * 1.5); margin-inline: auto; } /* a whole photo fits on the screen below the bar */
