@@ -120,9 +120,13 @@ main :focus-visible { outline-color: var(--ink); }
 
 .about { display: grid; gap: clamp(48px, 7vw, 120px); }
 .about .intro { gap: 28px; margin-bottom: 0; }
-.about .split img { object-fit: cover; aspect-ratio: 4 / 5; object-position: 50% 60%; }
-.about figcaption { display: grid; gap: 8px; margin-top: 22px; }
-.about figcaption h2 { text-transform: uppercase; letter-spacing: .04em; }
+.about .split > img { object-position: 50% 60%; }
+.person { display: grid; gap: 8px; }
+.person h2 { text-transform: uppercase; letter-spacing: .04em; }
+@media (min-width: 761px) {
+  .about { padding-inline: max(14vw, (100% - 1120px) / 2); } /* wider side margins than the other pages */
+  .about .split { grid-template-columns: 2fr 3fr; gap: clamp(32px, 5vw, 72px); }
+}
 
 /* Contact: the photo fills the screen below the header, with the form at the foot of it */
 .page-full { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
