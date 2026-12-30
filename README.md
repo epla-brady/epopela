@@ -32,7 +32,7 @@ The two portraits (`images/about/`) are supplied by Elizabeth Pope, Landscape Ar
 
 The photo on the Contact page (`images/contact/`) is supplied by Elizabeth Pope, Landscape Architect.
 
-The House Beautiful picture on the Recognition page (`images/press/`) is supplied by Elizabeth Pope, Landscape Architect.
+The House Beautiful picture on the Recognition page (`images/press/house-beautiful.jpg`) is supplied by Elizabeth Pope, Landscape Architect. The Color By K picture (`images/press/color-by-k.jpg`) is by Marni Rothschild Durlach, © Marni Rothschild Pictures, used with permission.
 
 The garden photos on the other pages are stock photos from Unsplash, used under the [Unsplash License](https://unsplash.com/license).
 
