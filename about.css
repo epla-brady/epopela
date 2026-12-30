@@ -1,0 +1,41 @@
+/* The About page and the page for each person */
+.portrait { object-fit: cover; aspect-ratio: 4 / 5; object-position: 50% 60%; }
+.about { flex: 1; } /* fills the screen */
+.about a { text-decoration: none; }
+
+.people { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
+.people a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; transition: opacity .25s; }
+.people a:hover { opacity: .8; }
+.people h2, .back { font-family: var(--heading); font-size: 16px; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; } /* matches the header links */
+.people h2 { justify-self: center; text-align: center; }
+
+/* These pages have no header, only the back button */
+.profile { position: relative; display: grid; gap: 36px; align-items: start; padding-top: 104px; }
+.profile > div { display: grid; gap: 16px; font-size: 17px; }
+.profile p { text-wrap: pretty; } /* avoids a single word on the last line */
+.profile h1 { font-size: clamp(26px, 2.3vw, 36px); line-height: 1.1; letter-spacing: .04em; text-transform: uppercase; margin-bottom: -10px; }
+.back { position: absolute; top: 30px; left: var(--edge); display: flex; align-items: center; gap: 14px; min-height: 44px; transition: opacity .25s; }
+.back:hover { opacity: .65; }
+@media (min-width: 761px) {
+  .people { gap: clamp(60px, 7vw, 100px); }
+  .people h2 { white-space: nowrap; }
+  .profile {
+    grid-template-columns: 300px 1fr; gap: clamp(32px, 5vw, 72px); padding-inline: max(var(--edge), (100% - 960px) / 2);
+    padding-top: calc(var(--logo) * .1744 + 2 * var(--logo-top) + clamp(48px, 7vw, 120px)); /* level with the photos on the About page */
+  }
+  .profile-brady { grid-template-columns: 1fr 300px; }
+  .profile-brady .portrait { order: 1; } /* photo on the right, matching its place on the About page */
+}
+
+/* Clicking a photo slides it to its place on the person's page. Browsers without this feature just open the page. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .portrait-elizabeth { view-transition-name: elizabeth; }
+  .portrait-brady { view-transition-name: brady; }
+  ::view-transition-group(*) { animation-duration: .8s; animation-timing-function: cubic-bezier(.4, 0, .2, 1); }
+  .profile > div { view-transition-name: biography; }
+  ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .8s; }
+  /* The other photo or the biography leaves first, then its replacement fades in */
+  ::view-transition-old(*):only-child { animation-duration: .35s; animation-fill-mode: both; }
+  ::view-transition-new(*):only-child { animation-duration: .45s; animation-delay: .35s; animation-fill-mode: both; }
+}

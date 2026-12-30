@@ -118,12 +118,6 @@ main :focus-visible { outline-color: var(--ink); }
 .split > div { display: grid; gap: 22px; }
 .split > img { object-fit: cover; aspect-ratio: 4 / 5; }
 
-.about { display: grid; gap: clamp(48px, 7vw, 120px); }
-.about .intro { gap: 28px; margin-bottom: 0; }
-.about .split img { object-fit: cover; aspect-ratio: 4 / 5; object-position: 50% 60%; }
-.about figcaption { display: grid; gap: 8px; margin-top: 22px; }
-.about figcaption h2 { text-transform: uppercase; letter-spacing: .04em; }
-
 /* Contact: the photo fills the screen below the header, with the form at the foot of it */
 .page-full { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
 .page-full .header { flex: none; }
