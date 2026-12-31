@@ -20,9 +20,6 @@
 @media (max-width: 760px) { .team .lead { text-wrap: pretty; } } /* balancing stops working past six lines */
 .team > .lead { margin-bottom: clamp(44px, 5.5vw, 88px); }
 .people p { margin-top: -12px; font-size: 17px; text-align: center; }
-.invitation { display: grid; justify-items: center; gap: 22px; margin-top: clamp(56px, 7vw, 110px); }
-.invitation a { padding: 13px 34px 9px; line-height: 1.4; border: 1px solid; font-family: var(--heading); font-size: 16px; letter-spacing: .2em; text-transform: uppercase; transition: opacity .25s; }
-.invitation a:hover { opacity: .65; }
 
 .people { scroll-margin-top: 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
 .people a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; transition: opacity .25s; }
