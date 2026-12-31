@@ -11,6 +11,7 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 - **Timing and number of slides:** set at the top of `slideshow.js`.
 - **Opening:** the brand mark is `images/mark-moss.svg`. Its hold and fade times are at the top of `opening.js` and its size is in `opening.css`; after changing either, raise its `?v=` number in `index.html`.
 - **Styles and script:** after changing `styles.css`, `menu.js` or `slideshow.js`, raise the `?v=` number in every `.html` file so returning visitors get the new version.
+- **About opening:** the timings for the full-screen drawing are at the top of `about-opening.js`, and the strength of the faded background is the `.drawing` opacity in `about.css`; after changing either, raise its `?v=` number.
 - **About:** `about.html` shows the two portraits, which open `elizabeth.html` and `brady.html`. Their layout and the sliding transition are in `about.css`; after changing it, raise its `?v=` number in those three files.
 - **Portfolio:** each project is one `<li>` in `portfolio.html`, with a horizontal (3:2) picture and the name and location shown on hover, and a gallery page such as `tidal-oaks.html`. To add a project, put 2400px and 1200px wide photos in a new folder in `images/projects/`, copy both of those, add `class="tall"` to vertical photos (they sit in pairs, or in threes with `class="tall three"`), and give the project's picture the same new `view-transition-name` on both pages. Shared layout is in `gallery.css`; after changing it, raise its `?v=` number in those files.
 - **Recognition:** each article is one `<li>` in `recognition.html`: a portrait (4:5) picture from `images/press/`, its link, and the name shown on hover. On touch screens the name sits below the picture.
@@ -29,7 +30,7 @@ GitHub Pages can't process forms, so the form on the Contact page posts to [Web3
 
 The four homepage slides (`01` to `04`) are project photos supplied by Elizabeth Pope, Landscape Architect.
 
-The garden plan at the top of the About page (`images/about/garden-plan-*.jpg`) is cropped from a drawing by Elizabeth Pope, Landscape Architect.
+The garden drawing on the About page (`images/about/garden-drawing-*.webp`) is by Elizabeth Pope, Landscape Architect. The lettering and room plan were removed for the site; the `tall` files are the same drawing turned on its side for phones.
 
 The two portraits (`images/about/`) are supplied by Elizabeth Pope, Landscape Architect.
 

@@ -3,11 +3,21 @@
 .about { flex: 1; } /* fills the screen */
 .about a { text-decoration: none; }
 
-/* The drawing runs the full width of the page, below the header */
-.team { padding-top: 0; }
-.team .opening-plan { width: calc(100% + 2 * var(--edge)); max-width: none; height: clamp(190px, 24vw, 460px); margin-inline: calc(-1 * var(--edge)); object-fit: cover; object-position: 20% 50%; }
+/* The garden drawing fills the screen when the page opens, then fades to a faint background.
+   about-opening.js decides when it plays and holds the timings. */
+.has-drawing { background: var(--gardenia); }
+.drawing { position: fixed; inset: 0; height: 100lvh; z-index: 0; opacity: .16; pointer-events: none; }
+.drawing img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.page.has-drawing .header { background: none; }
+.has-drawing .team { position: relative; z-index: 1; background: none; }
+.is-opening { overflow: hidden; }
+.is-opening .drawing, .is-opening .header, .is-opening .team { opacity: 0; }
+.is-opening .header, .is-opening .team { visibility: hidden; }
+.is-drawing-shown .drawing { opacity: 1; transition: opacity var(--show) ease-in-out; }
+.is-settling .drawing, .is-settling .header, .is-settling .team { transition: opacity var(--fade-drawing) ease-in-out; }
+
 .team .lead { max-width: 30em; margin-inline: auto; text-align: center; text-wrap: balance; }
-.team > .lead { margin-block: clamp(44px, 5.5vw, 88px); }
+.team > .lead { margin-bottom: clamp(44px, 5.5vw, 88px); }
 .people p { margin-top: -12px; font-size: 17px; text-align: center; }
 .invitation { display: grid; justify-items: center; gap: 22px; margin-top: clamp(56px, 7vw, 110px); }
 .invitation a { padding: 13px 34px 9px; line-height: 1.4; border: 1px solid; font-family: var(--heading); font-size: 16px; letter-spacing: .2em; text-transform: uppercase; transition: opacity .25s; }

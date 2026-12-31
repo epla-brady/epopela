@@ -12,8 +12,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400&display=swap">
 <link rel="stylesheet" href="styles.css?v=21">
 <link rel="stylesheet" href="about.css?v=3">
+<script src="about-opening.js?v=1"></script>
 </head>
-<body class="page page-full">
+<body class="page page-full has-drawing">
+<picture class="drawing" aria-hidden="true">
+  <source media="(max-aspect-ratio: 1/1)" srcset="images/about/garden-drawing-tall-800.webp 800w, images/about/garden-drawing-tall-1300.webp 1300w" sizes="max(100vw, 68vh)">
+  <img src="images/about/garden-drawing-2400.webp" srcset="images/about/garden-drawing-1400.webp 1400w, images/about/garden-drawing-2400.webp 2400w" sizes="max(100vw, 149vh)" width="2400" height="1614" alt="" fetchpriority="high">
+</picture>
 <header class="header">
   <div class="brand"><a href="./">
     <img src="images/logo.svg" width="1000" height="174" alt="Elizabeth Pope, Landscape Architect">
@@ -33,7 +38,6 @@
 
 <main class="about team">
   <h1 class="visually-hidden">About</h1>
-  <img class="opening-plan" src="images/about/garden-plan-2545.jpg" srcset="images/about/garden-plan-1400.jpg 1400w, images/about/garden-plan-2545.jpg 2545w" sizes="max(100vw, 1100px)" width="2545" height="492" alt="Hand-drawn garden plan with a round cistern, a brick seating area and a winding path between maple trees">
   <p class="lead">Elizabeth Pope Landscape Architect is a full-service garden design firm in Charleston, founded in 2020. We create timeless, thoughtful outdoor spaces shaped by each property and the architecture around it.</p>
   <ul class="people" id="people">
     <li><a href="elizabeth.html">
