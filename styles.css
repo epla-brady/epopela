@@ -162,6 +162,7 @@ main :focus-visible { outline-color: var(--ink); }
   .press a > * { grid-area: 1 / 1; }
   .press-name { z-index: 1; align-self: center; padding: 20px; opacity: 0; transition: opacity .35s; }
   .press a:is(:hover, :focus-visible) > :first-child { opacity: .3; }
+  .press a:is(:hover, :focus-visible) > .has-lettering { opacity: .1; } /* keeps the name readable over a picture with words in it */
   .press a:is(:hover, :focus-visible) .press-name { opacity: 1; }
 }
 
