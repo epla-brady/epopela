@@ -1,6 +1,6 @@
 const SHOW_SECONDS = 0.8;
-const HOLD_SECONDS = 2; // same as the homepage opening
-const FADE_SECONDS = 2;
+const HOLD_SECONDS = 1.5;
+const FADE_SECONDS = 1.5;
 const MAX_WAIT_SECONDS = 3; // extra time a slow connection gets to load the photo
 
 const pause = (seconds) => new Promise((resolve) => setTimeout(resolve, seconds * 1000));
