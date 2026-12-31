@@ -3,7 +3,17 @@
 .about { flex: 1; } /* fills the screen */
 .about a { text-decoration: none; }
 
-.people { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
+/* The drawing runs the full width of the page, below the header */
+.team { padding-top: 0; }
+.team .opening-plan { width: calc(100% + 2 * var(--edge)); max-width: none; height: clamp(190px, 24vw, 460px); margin-inline: calc(-1 * var(--edge)); object-fit: cover; object-position: 20% 50%; }
+.team .lead { max-width: 30em; margin-inline: auto; text-align: center; text-wrap: balance; }
+.team > .lead { margin-block: clamp(44px, 5.5vw, 88px); }
+.people p { margin-top: -12px; font-size: 17px; text-align: center; }
+.invitation { display: grid; justify-items: center; gap: 22px; margin-top: clamp(56px, 7vw, 110px); }
+.invitation a { padding: 13px 34px 9px; line-height: 1.4; border: 1px solid; font-family: var(--heading); font-size: 16px; letter-spacing: .2em; text-transform: uppercase; transition: opacity .25s; }
+.invitation a:hover { opacity: .65; }
+
+.people { scroll-margin-top: 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
 .people a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; transition: opacity .25s; }
 .people a:hover { opacity: .8; }
 .people h2 { font-family: var(--heading); font-size: 16px; line-height: 1.4; letter-spacing: .2em; text-transform: uppercase; } /* matches the header links */
@@ -19,7 +29,7 @@
   .people h2 { white-space: nowrap; }
   .profile {
     grid-template-columns: 300px 1fr; gap: clamp(32px, 5vw, 72px); padding-inline: max(var(--edge), (100% - 960px) / 2);
-    padding-top: calc(var(--logo) * .1744 + 2 * var(--logo-top) + clamp(48px, 7vw, 120px)); /* level with the photos on the About page */
+    padding-top: calc(var(--logo) * .1744 + 2 * var(--logo-top) + clamp(48px, 7vw, 120px));
   }
   .profile-brady { grid-template-columns: 1fr 300px; }
   .profile-brady .portrait { order: 1; } /* photo on the right, matching its place on the About page */
