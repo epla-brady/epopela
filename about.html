@@ -4,16 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | Elizabeth Pope, Landscape Architect</title>
-<meta name="description" content="About Elizabeth Pope Williamson, PLA, and Elizabeth Pope Landscape Architect (EPLA), a full-service garden design firm.">
+<meta name="description" content="About Elizabeth Pope Williamson, PLA, and Elizabeth Pope Landscape Architect (EPLA), a full-service landscape architecture firm.">
 <link rel="icon" href="images/icon-96.png?v=1" type="image/png" sizes="96x96">
 <link rel="icon" href="images/icon.svg?v=1" type="image/svg+xml" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400&display=swap">
 <link rel="stylesheet" href="styles.css?v=21">
-<link rel="stylesheet" href="about.css?v=2">
+<link rel="stylesheet" href="about.css?v=3">
+<script src="about-opening.js?v=1"></script>
 </head>
-<body class="page page-full">
+<body class="page page-full has-drawing">
+<picture class="drawing" aria-hidden="true">
+  <source media="(max-aspect-ratio: 1/1)" srcset="images/about/garden-drawing-tall-800.webp 800w, images/about/garden-drawing-tall-1300.webp 1300w" sizes="max(100vw, 68vh)">
+  <img src="images/about/garden-drawing-2400.webp" srcset="images/about/garden-drawing-1400.webp 1400w, images/about/garden-drawing-2400.webp 2400w" sizes="max(100vw, 149vh)" width="2400" height="1614" alt="" fetchpriority="high">
+</picture>
 <header class="header">
   <div class="brand"><a href="./">
     <img src="images/logo.svg" width="1000" height="174" alt="Elizabeth Pope, Landscape Architect">
@@ -31,18 +36,25 @@
   </nav>
 </header>
 
-<main class="about">
+<main class="about team">
   <h1 class="visually-hidden">About</h1>
-  <ul class="people">
+  <p class="lead">Elizabeth Pope Landscape Architect is a full-service landscape architecture firm in Charleston, founded in 2020. We create timeless, thoughtful outdoor spaces shaped by each property and the architecture around it.</p>
+  <ul class="people" id="people">
     <li><a href="elizabeth.html">
       <img class="portrait portrait-elizabeth" src="images/about/elizabeth-1600.jpg" srcset="images/about/elizabeth-800.jpg 800w, images/about/elizabeth-1600.jpg 1600w" sizes="(max-width: 760px) 92vw, 300px" width="1600" height="2400" alt="Elizabeth Pope Williamson standing in a walled garden">
       <h2>Elizabeth Pope Williamson, PLA</h2>
+      <p>Founder &amp; Principal</p>
     </a></li>
     <li><a href="brady.html">
       <img class="portrait portrait-brady" src="images/about/brady-1600.jpg" srcset="images/about/brady-800.jpg 800w, images/about/brady-1600.jpg 1600w" sizes="(max-width: 760px) 92vw, 300px" width="1600" height="2400" alt="Brady Rodts standing in an arched garden gateway">
       <h2>Brady Rodts</h2>
+      <p>Design Associate</p>
     </a></li>
   </ul>
+  <div class="invitation">
+    <p class="lead">Thinking about a garden of your own?</p>
+    <a href="contact.html">Get in touch</a>
+  </div>
 </main>
 
 <script src="menu.js?v=4"></script>
