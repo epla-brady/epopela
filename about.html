@@ -11,14 +11,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400&display=swap">
 <link rel="stylesheet" href="styles.css?v=21">
-<link rel="stylesheet" href="about.css?v=3">
-<script src="about-opening.js?v=1"></script>
+<link rel="stylesheet" href="about.css?v=4">
+<script src="about-opening.js?v=2"></script>
 </head>
-<body class="page page-full has-drawing">
-<picture class="drawing" aria-hidden="true">
-  <source media="(max-aspect-ratio: 1/1)" srcset="images/about/garden-drawing-tall-800.webp 800w, images/about/garden-drawing-tall-1300.webp 1300w" sizes="max(100vw, 68vh)">
-  <img src="images/about/garden-drawing-2400.webp" srcset="images/about/garden-drawing-1400.webp 1400w, images/about/garden-drawing-2400.webp 2400w" sizes="max(100vw, 149vh)" width="2400" height="1614" alt="" fetchpriority="high">
-</picture>
+<body class="page page-full has-backdrop">
+<div class="backdrop" aria-hidden="true">
+  <img src="images/about/foxgloves-2000.webp" srcset="images/about/foxgloves-1200.webp 1200w, images/about/foxgloves-2000.webp 2000w, images/about/foxgloves-2880.webp 2880w" sizes="(max-aspect-ratio: 1/1) 80vh, max(100vw, 150vh)" width="2880" height="1920" alt="" fetchpriority="high">
+</div>
 <header class="header">
   <div class="brand"><a href="./">
     <img src="images/logo.svg" width="1000" height="174" alt="Elizabeth Pope, Landscape Architect">
@@ -51,10 +50,6 @@
       <p>Design Associate</p>
     </a></li>
   </ul>
-  <div class="invitation">
-    <p class="lead">Thinking about a garden of your own?</p>
-    <a href="contact.html">Get in touch</a>
-  </div>
 </main>
 
 <script src="menu.js?v=4"></script>
