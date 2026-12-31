@@ -30,7 +30,7 @@ GitHub Pages can't process forms, so the form on the Contact page posts to [Web3
 
 The four homepage slides (`01` to `04`) are project photos supplied by Elizabeth Pope, Landscape Architect.
 
-The garden drawing on the About page (`images/about/garden-drawing-*.webp`) is by Elizabeth Pope, Landscape Architect. The lettering and room plan were removed for the site; the `tall` files are the same drawing turned on its side for phones.
+The garden drawing on the About page (`images/about/garden-drawing-*.webp`) is by Elizabeth Pope, Landscape Architect. The lettering outside the house was removed for the site; the `tall` files are the same drawing turned on its side for phones.
 
 The two portraits (`images/about/`) are supplied by Elizabeth Pope, Landscape Architect.
 
