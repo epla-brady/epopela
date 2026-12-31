@@ -35,7 +35,7 @@ The photo on the Contact page (`images/contact/`) is supplied by Elizabeth Pope,
 
 The House Beautiful picture on the Recognition page (`images/press/house-beautiful.jpg`) is supplied by Elizabeth Pope, Landscape Architect. The Color By K picture (`images/press/color-by-k.jpg`) is by Marni Rothschild Durlach, © Marni Rothschild Pictures, used with permission.
 
-The two Two Meeting Street Inn pictures on the Recognition page (`images/press/kiawah-goes-to-town.jpg` and `images/press/inn-keeping.jpg`) are cropped from that project's Portfolio photos.
+The three Two Meeting Street Inn pictures on the Recognition page (`images/press/kiawah-goes-to-town.jpg`, `images/press/inn-keeping.jpg` and `images/press/carolopolis.jpg`) are cropped from that project's Portfolio photos.
 
 `images/press/charleston-single.jpg` is from the Charleston Magazine article it links to (August 2023, photography by Margaret Wright), used with permission.
 
