@@ -17,6 +17,7 @@
 .is-settling .drawing, .is-settling .header, .is-settling .team { transition: opacity var(--fade-drawing) ease-in-out; }
 
 .team .lead { max-width: 30em; margin-inline: auto; text-align: center; text-wrap: balance; }
+@media (max-width: 760px) { .team .lead { text-wrap: pretty; } } /* balancing stops working past six lines */
 .team > .lead { margin-bottom: clamp(44px, 5.5vw, 88px); }
 .people p { margin-top: -12px; font-size: 17px; text-align: center; }
 .invitation { display: grid; justify-items: center; gap: 22px; margin-top: clamp(56px, 7vw, 110px); }
