@@ -39,6 +39,8 @@ The two Two Meeting Street Inn pictures on the Recognition page (`images/press/k
 
 `images/press/charleston-single.jpg` is from the Charleston Magazine article it links to (August 2023, photography by Margaret Wright), used with permission.
 
+`images/press/carolopolis.jpg` shows the Carolopolis Pro Merito plaque, taken from the Preservation Society of Charleston's 2025 award board for 2 Meeting Street.
+
 `images/press/potted-boxwood.png` is the logo of The Potted Boxwood, whose video it links to. It stands in until a clip from the video arrives.
 
 The project photos on the Portfolio page (`images/projects/`) are supplied by Elizabeth Pope, Landscape Architect. The Colonial Oasis photos are by Marni Rothschild Durlach, © Marni Rothschild Pictures, used with permission.
