@@ -19,7 +19,6 @@
 .team .lead { max-width: 30em; margin-inline: auto; text-align: center; text-wrap: balance; }
 @media (max-width: 760px) { .team .lead { text-wrap: pretty; } } /* balancing stops working past six lines */
 .team > .lead { margin-bottom: clamp(44px, 5.5vw, 88px); }
-.people p { margin-top: -12px; font-size: 17px; text-align: center; }
 
 .people { scroll-margin-top: 48px; display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; gap: 16px; }
 .people a { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; transition: opacity .25s; }
