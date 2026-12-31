@@ -1,5 +1,5 @@
 const SLIDE_COUNT = 4;      // images/01 to images/04
-const SECONDS_PER_SLIDE = 6;
+const SECONDS_PER_SLIDE = 5;
 
 const stage = document.getElementById("slides");
 const slides = [stage.querySelector(".slide")];
