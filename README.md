@@ -2,7 +2,7 @@
 
 The website of Elizabeth Pope, Landscape Architect: a full-screen homepage slideshow of four project photos, plus Portfolio, About, Recognition, Contact and Privacy pages. Plain HTML, CSS and JavaScript, with no build step.
 
-Run it locally with `python3 -m http.server 8000`, then open http://localhost:8000.
+Run it locally with `npx serve`, then open the address it prints.
 
 ## Editing
 
@@ -15,6 +15,7 @@ Run it locally with `python3 -m http.server 8000`, then open http://localhost:80
 - **About:** `about.html` shows the two portraits, which open `elizabeth.html` and `brady.html`. Their layout and the sliding transition are in `about.css`; after changing it, raise its `?v=` number in those three files.
 - **Portfolio:** each project is one `<li>` in `portfolio.html`, with a horizontal (3:2) picture and the name and location shown on hover, and a gallery page such as `tidal-oaks.html`. To add a project, put 2400px and 1200px wide photos in a new folder in `images/projects/`, copy both of those, add `class="tall"` to vertical photos (they sit in pairs, or in threes with `class="tall three"`), and give the project's picture the same new `view-transition-name` on both pages. Shared layout is in `gallery.css`; after changing it, raise its `?v=` number in those files.
 - **Recognition:** each article is one `<li>` in `recognition.html`: a portrait (4:5) picture from `images/press/`, its link, and the name shown on hover. On touch screens the name sits below the picture.
+- **Links:** link to pages without the ending, such as `about` rather than `about.html`. GitHub Pages finds the file, and addresses with `.html` keep working too.
 - **Menu:** the header is repeated in every `.html` file except `elizabeth.html`, `brady.html` and the project galleries, which have a back button instead, so change it in each one. No page has a footer.
 - **Sample content:** search the `.html` files for `To come` to find text that still needs replacing.
 
